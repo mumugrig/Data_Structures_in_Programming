@@ -1,6 +1,7 @@
 #include <cstdlib>
+#include <deque>
 
-template <class T, class Container>
+template <class T, class Container = std::deque<T>>
 class Stack { 
   Container data;
 
