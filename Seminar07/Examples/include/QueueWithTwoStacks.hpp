@@ -22,7 +22,7 @@ public:
   }
 
   size_t size() const{
-    return out.size() && in.size();
+    return out.size() + in.size();
   }
 
   void push(const T& element){
@@ -36,7 +36,7 @@ public:
 
   T& peek() {
     moveElements();
-    out.peek();
+    return out.peek();
   }
 
 };

@@ -1,3 +1,4 @@
+#pragma once
 #include <cstdlib>
 #include <deque>
 
@@ -24,10 +25,10 @@ public:
   }
 
   T& peek() {
-    return *data.begin();
+    return data.back();
   }
 
   const T& peek() const {
-    return *data.begin();
+    return data.back();
   }
 };
